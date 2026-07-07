@@ -83,7 +83,7 @@
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" height="150" />
+<img src="https://streak-stats.demolab.com?user=xparrth&theme=tokyonight&hide_border=true" height="150" />
 
 </div>
 
