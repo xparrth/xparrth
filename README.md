@@ -71,23 +71,7 @@
 
 ---
 
-### 📊 GitHub stats
 
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=xparrth&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" height="160" />
-&nbsp;&nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=xparrth&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" height="160" />
-
-</div>
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=xparrth&theme=tokyonight&hide_border=true" height="150" />
-
-</div>
-
----
 
 ### 📌 Featured project
 
