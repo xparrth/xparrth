@@ -24,16 +24,10 @@
 <td>Gwalior, India</td>
 </tr>
 <tr>
-<td>📖 <b>Currently</b></td>
-<td>Grinding Striver's A2Z DSA sheet in C++</td>
 </tr>
 <tr>
-<td>🔭 <b>Exploring</b></td>
-<td>AI/ML and Data Science fundamentals</td>
 </tr>
 <tr>
-<td>🚀 <b>Goal</b></td>
-<td>Build a strong SDE profile and crack top-tier placements</td>
 </tr>
 <tr>
 </tr>
