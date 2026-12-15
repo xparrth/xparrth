@@ -1,92 +1,39 @@
+# Parth Gautam
 
+IT undergraduate at ABV-IIITM Gwalior, interested in open-source development, scientific computing, and machine learning.
 
-<div align="center">
+Currently working on problem-solving with C++, exploring Python's scientific computing ecosystem, and contributing to open-source projects.
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=28&pause=1000&color=378ADD&center=true&vCenter=true&width=600&lines=Hey%2C+I'm+Parth+%F0%9F%91%8B;CS+Undergrad+%40+IIITM+Gwalior;DSA+Grinder+%7C+AI%2FML+Learner;Building+cool+stuff+with+React" alt="Typing SVG" />
+## Areas of Interest
+- Open-source software
+- Machine Learning and AI
+- Scientific Computing
+- Data Structures and Algorithms
 
-<br/>
+## Technical Skills
 
-![Profile views](https://komarev.com/ghpvc/?username=xparrth&style=flat-square&color=378ADD)
+**Languages:** C, C++, Python, Java, JavaScript
 
-</div>
+**Frameworks & Technologies:** React, Django, HTML, CSS
 
----
+**Databases:** MySQL, SQLite
 
-### 🧑‍💻 About me
+**Tools:** Git, GitHub, VS Code
 
-<table>
-<tr>
-<td>🎓 <b>College</b></td>
-<td>ABV-IIITM Gwalior — Information Management (2nd year)</td>
-</tr>
-<tr>
-<td>📍 <b>Location</b></td>
-<td>Gwalior, India</td>
-</tr>
-<tr>
-</tr>
-<tr>
-</tr>
-<tr>
-</tr>
-<tr>
-</tr>
-</table>
+**Currently Learning:** NumPy, pandas, scikit-learn
 
----
+## Projects
 
-### 🛠️ Tech stack
+**[PixelForge](https://github.com/xparrth/pixelforge)**  
+Browser-based pixel art editor built using vanilla JavaScript. Supports drawing tools, flood fill, and PNG/JSON import and export.
 
-**Languages**
+**[Student Expense Manager](https://github.com/xparrth/expmanagement)**  
+Django-based application for tracking and managing student expenses.
 
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+**[DSA Practice](https://github.com/xparrth/DSA)**  
+C++ solutions to data structures and algorithms problems.
 
-**Web and databases**
+## Links
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-
-**Currently learning**
-
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-
-**Tools**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
-
-
----
-
-
-
-### 📌 Featured project
-
-> **[Student Expense Mansger](https://github.com/xparrth/expmanagement — A full-stack web app built with React and MySQL. [A web application that helps any student track their day to day expenses]
-
----
-
-### 🤝 Let's connect
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/parth-gautam-79b6b233b)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:gautamparth64@gmail.com)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/username010)
-[![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=flat-square&logo=codeforces&logoColor=white)](https://codeforces.com/profile/hh)
-
-</div>
-
----
-
-<div align="center">
-  <i>Open to collaborations, open source, and interesting side projects.</i>
-</div>
-
+- [LinkedIn](https://linkedin.com/in/parth-gautam-79b6b233b)
+- [GitHub](https://github.com/xparrth)
