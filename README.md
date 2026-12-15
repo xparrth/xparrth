@@ -1,6 +1,6 @@
 # Parth Gautam
 
-IT undergraduate at ABV-IIITM Gwalior, interested in open-source development, scientific computing, and machine learning.
+IT undergraduate interested in open-source development, scientific computing, and machine learning.
 
 Currently working on problem-solving with C++, exploring Python's scientific computing ecosystem, and contributing to open-source projects.
 
