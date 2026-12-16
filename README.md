@@ -24,14 +24,8 @@ Currently working on problem-solving with C++, exploring Python's scientific com
 
 ## Projects
 
-**[PixelForge](https://github.com/xparrth/pixelforge)**  
-Browser-based pixel art editor built using vanilla JavaScript. Supports drawing tools, flood fill, and PNG/JSON import and export.
-
 **[Student Expense Manager](https://github.com/xparrth/expmanagement)**  
 Django-based application for tracking and managing student expenses.
-
-**[DSA Practice](https://github.com/xparrth/DSA)**  
-C++ solutions to data structures and algorithms problems.
 
 ## Links
 
